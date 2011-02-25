@@ -50,7 +50,7 @@
     <string name="sync_disabled" msgid="185731301298967302">"Синхронизация выключена"</string>
     <string name="sync_error" msgid="681431702824599812">"Ошибка синхронизации"</string>
     <string name="add_account_label" msgid="2035321485672826779">"Добавить аккаунт"</string>
-    <string name="header_data_and_synchronization" msgid="6286257845276834071">"Данные и синхронизация"</string>
+    <string name="header_data_and_synchronization" msgid="6286257845276834071">"Cинхронизация"</string>
     <string name="preference_change_password_title" msgid="6468827554159468315">"Изменить пароль"</string>
     <string name="header_account_settings" msgid="4950809499418403792">"Настройки аккаунта"</string>
     <string name="remove_account_label" msgid="5624712684599197863">"Удалить аккаунт"</string>
@@ -58,7 +58,7 @@
     <string name="finish_button_label" msgid="6121560986057356757">"Готово"</string>
     <string name="really_remove_account_title" msgid="8808121039511188784">"Удалить аккаунт"</string>
     <string name="really_remove_account_message" msgid="3293445755620109578">"Вы действительно хотите удалить этот аккаунт? Это приведет к потере всех связанных с ним сообщений, контактов и других данных, имеющихся в телефоне. "\n"Продолжить?"</string>
-    <string name="remove_account_failed" msgid="8178924513521241001">"Этот аккаунт используется некоторыми приложениями. Чтобы удалить его, нужно восстановить настройки по умолчанию (при этом все личные данные будут потеряны). Для этого откройте \"Настройки\" в разделе \"Конфиденциальность\"."</string>
+    <string name="remove_account_failed" msgid="8178924513521241001">"Данный аккаунт используется некоторыми приложениями. Чтобы удалить его, перейдите в меню \"Настройки\", выберите пункт \"Восстановление и сброс\" и нажмите \"Сброс настроек\". Обратите внимание: при этом все ваши личные данные будут также удалены с устройства."</string>
     <string name="provider_label" msgid="6191617139291321517">"Подписки Push"</string>
     <string name="sync_item_title" msgid="7984962124867021854">"Синхр. <xliff:g id="AUTHORITY">%s</xliff:g>"</string>
     <string name="cant_sync_dialog_title" msgid="3016197392261471761">"Не удается синхронизировать вручную"</string>
